@@ -151,11 +151,15 @@ document.getElementById("contactForm").addEventListener("submit",async(e)=>{
  message:document.getElementById("message").value.trim()
  })
  });
- if(!response.ok)throw new Error("Gagal mengirim");
+ if(!response.ok){
+  const detail=await response.text();
+  throw new Error(detail);
+ }
  status.textContent="Pesan berhasil dikirim!";
  e.target.reset();
- }catch(err){status.textContent="Pesan gagal. Periksa konfigurasi Supabase."}
-});
+ }catch(err){
+  status.textContent="Gagal: "+err.message;
+}
 </script>
 </body>
   </html>
