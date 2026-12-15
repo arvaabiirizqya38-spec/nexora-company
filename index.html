@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXORA — Digital Innovation</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{background:#080914;color:#f5f5ff;font-family:Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:25px 8%;position:sticky;top:0;background:#080914ed;z-index:9;border-bottom:1px solid #ffffff12}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px}
+.logo span{color:#a78bfa}
+.links{display:flex;gap:27px;color:#b8b8ca;font-size:14px}
+.links a:hover{color:#a78bfa}
+.btn{display:inline-block;padding:14px 24px;border-radius:9px;background:#8b5cf6;color:white;font-weight:bold;border:0;cursor:pointer}
+.btn:hover{background:#a78bfa;transform:translateY(-2px)}
+.hero{padding:115px 8% 100px;min-height:610px;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:450px;height:450px;background:#7c3aed38;filter:blur(100px);right:5%;top:10%}
+.hero-content{max-width:750px;position:relative}
+.tag{color:#b59aff;border:1px solid #7c3aed70;border-radius:30px;padding:9px 16px;display:inline-block;font-size:13px;margin-bottom:28px}
+h1{font-size:clamp(45px,7vw,83px);line-height:1.05;letter-spacing:-3px;margin-bottom:25px}
+.gradient{background:linear-gradient(90deg,#a78bfa,#60a5fa);-webkit-background-clip:text;color:transparent}
+.hero p,.intro{color:#a4a4b8;line-height:1.8;font-size:17px;max-width:600px}
+.actions{display:flex;gap:15px;margin-top:32px;flex-wrap:wrap}
+.btn2{padding:14px 24px;border:1px solid #343448;border-radius:9px}
+.stats{display:flex;gap:60px;margin-top:65px;flex-wrap:wrap}
+.stats strong{font-size:29px;display:block}
+.stats small{color:#9292a8}
+section{padding:90px 8%}
+.label{color:#a78bfa;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold;margin-bottom:15px}
+h2{font-size:clamp(30px,4vw,46px);margin-bottom:18px;letter-spacing:-1px}
+.sectionhead{margin-bottom:45px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:linear-gradient(145deg,#151526,#0d0d19);border:1px solid #ffffff12;border-radius:18px;padding:30px;transition:.3s}
+.card:hover{transform:translateY(-7px);border-color:#8b5cf6}
+.icon{font-size:30px;margin-bottom:22px}
+.card h3{font-size:21px;margin-bottom:13px}
+.card p{color:#9e9eb2;line-height:1.7}
+.about{background:#0d0d19}
+.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.visual{padding:45px;border-radius:22px;background:radial-gradient(circle at top right,#6335a9,#161528 55%);border:1px solid #ffffff15;min-height:300px;display:flex;align-items:center;justify-content:center;text-align:center}
+.visual strong{font-size:clamp(40px,6vw,70px);letter-spacing:5px}
+.project{height:170px;border-radius:12px;margin-bottom:22px;background:linear-gradient(135deg,#31205d,#151528 60%,#4c1d95);display:flex;align-items:center;justify-content:center;font-size:35px;font-weight:900}
+.project.blue{background:linear-gradient(135deg,#123a67,#101526,#155e75)}
+.project.pink{background:linear-gradient(135deg,#651d54,#171425,#9d174d)}
+.card small{color:#a78bfa;display:block;margin-top:18px}
+.contact{background:linear-gradient(180deg,#0d0d19,#080914)}
+.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+form{display:grid;gap:15px}
+input,textarea{background:#11111f;border:1px solid #29293d;border-radius:9px;padding:16px;color:white;font:inherit;width:100%}
+textarea{min-height:130px;resize:vertical}
+footer{padding:30px 8%;border-top:1px solid #ffffff12;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#9292a8;font-size:13px}
+@media(max-width:800px){.cards{grid-template-columns:1fr}.aboutgrid,.contactgrid{grid-template-columns:1fr}.links{gap:12px;font-size:12px}.hero{padding-top:85px}.stats{gap:30px}nav{padding:20px 5%}.logo{font-size:20px}section{padding:70px 6%}}
+@media(max-width:450px){.links a:nth-child(2),.links a:nth-child(3){display:none}h1{letter-spacing:-1.5px}}
+</style>
+</head>
+<body>
+<nav>
+<a class="logo" href="#">NEX<span>ORA</span></a>
+<div class="links">
+<a href="#home">Home</a><a href="#about">About</a>
+<a href="#services">Services</a><a href="#work">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<header class="hero" id="home">
+<div class="hero-content">
+<div class="tag">✦ DIGITAL CREATIVE COMPANY</div>
+<h1>We Build<br><span class="gradient">Digital Future.</span></h1>
+<p>Kami membantu bisnis berkembang melalui teknologi, kreativitas, dan strategi digital yang inovatif. Ubah ide menjadi pengalaman digital yang luar biasa.</p>
+<div class="actions">
+<a class="btn" href="#contact">Let's Work Together ↗</a>
+<a class="btn2" href="#work">Explore Projects</a>
+</div>
+<div class="stats">
+<div><strong>25+</strong><small>Projects</small></div>
+<div><strong>15+</strong><small>Happy Clients</small></div>
+<div><strong>3+</strong><small>Years Experience</small></div>
+</div>
+</div>
+</header>
+
+<section id="about" class="about">
+<div class="aboutgrid">
+<div>
+<div class="label">Who We Are</div>
+<h2>Turning Ideas Into <span class="gradient">Reality.</span></h2>
+<p class="intro">NEXORA adalah perusahaan kreatif digital yang berfokus pada pengembangan website, branding, dan solusi teknologi modern. Kami percaya setiap ide memiliki potensi menjadi sesuatu yang luar biasa.</p>
+<br><a class="btn" href="#services">Discover Our Services →</a>
+</div>
+<div class="visual"><strong>NEX<span class="gradient">ORA</span><br><small style="font-size:13px;letter-spacing:4px">INNOVATE • CREATE • GROW</small></strong></div>
+</div>
+</section>
+
+<section id="services">
+<div class="sectionhead"><div class="label">What We Do</div><h2>Our <span class="gradient">Services.</span></h2><p class="intro">Solusi kreatif untuk membawa bisnis kamu ke level berikutnya.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">✦</div><h3>Web Development</h3><p>Website modern, cepat, responsif, dan dirancang untuk memberikan pengalaman terbaik kepada pengguna.</p></div>
+<div class="card"><div class="icon">◈</div><h3>UI/UX Design</h3><p>Desain antarmuka menarik dengan pengalaman pengguna yang intuitif, nyaman, dan mudah digunakan.</p></div>
+<div class="card"><div class="icon">⌘</div><h3>Digital Branding</h3><p>Membangun identitas digital yang kuat, konsisten, dan berkesan untuk perusahaan maupun bisnis.</p></div>
+</div>
+</section>
+
+<section id="work" class="about">
+<div class="sectionhead"><div class="label">Selected Works</div><h2>Featured <span class="gradient">Projects.</span></h2><p class="intro">Beberapa konsep karya kreatif dari NEXORA.</p></div>
+<div class="cards">
+<div class="card"><div class="project">N.</div><h3>Nova Finance</h3><p>Konsep platform finansial dengan desain modern.</p><small>UI DESIGN · WEB</small></div>
+<div class="card"><div class="project blue">AURA</div><h3>Aura Studio</h3><p>Konsep website kreatif untuk digital agency.</p><small>BRANDING · WEBSITE</small></div>
+<div class="card"><div class="project pink">VYBE</div><h3>Vybe Creative</h3><p>Konsep identitas digital untuk generasi kreatif.</p><small>CREATIVE · DESIGN</small></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="contactgrid">
+<div><div class="label">Get In Touch</div><h2>Have an idea?<br><span class="gradient">Let's build it.</span></h2><p class="intro">Punya proyek atau ingin bekerja sama? Kirim pesan kepada kami melalui formulir ini.</p></div>
+<form id="contactForm">
+<input id="name" placeholder="Nama lengkap" required maxlength="100">
+<input id="email" type="email" placeholder="Email kamu" required maxlength="254">
+<textarea id="message" placeholder="Ceritakan ide atau proyek kamu..." required maxlength="2000"></textarea>
+<button class="btn" type="submit">Send Message ↗</button>
+<p id="status" style="color:#aaa;font-size:13px"></p>
+</form>
+</div>
+</section>
+
+<footer><a class="logo" href="#">NEX<span>ORA</span></a><span>© 2026 NEXORA Studio. All rights reserved.</span><span>Innovate. Create. Grow.</span></footer>
+
+<script>
+const SUPABASE_URL = "MASUKKAN_PROJECT_URL";
+const SUPABASE_KEY = "MASUKKAN_PUBLISHABLE_KEY";
+
+document.getElementById("contactForm").addEventListener("submit",async(e)=>{
+ e.preventDefault();
+ const status=document.getElementById("status");
+ status.textContent="Mengirim pesan...";
+ try{
+ const response=await fetch(SUPABASE_URL+"/rest/v1/messages",{
+ method:"POST",
+ headers:{
+ "Content-Type":"application/json",
+ "apikey":SUPABASE_KEY,
+ "Authorization":"Bearer "+SUPABASE_KEY,
+ "Prefer":"return=minimal"
+ },
+ body:JSON.stringify({
+ name:document.getElementById("name").value.trim(),
+ email:document.getElementById("email").value.trim(),
+ message:document.getElementById("message").value.trim()
+ })
+ });
+ if(!response.ok)throw new Error("Gagal mengirim");
+ status.textContent="Pesan berhasil dikirim!";
+ e.target.reset();
+ }catch(err){status.textContent="Pesan gagal. Periksa konfigurasi Supabase."}
+});
+</script>
+</body>
+  </html>
